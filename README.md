@@ -1,8 +1,9 @@
+[README.md](https://github.com/user-attachments/files/36083709/README.md)
 # 🏠 Andes Capital Real Estate — Dashboard de Ventas en Power BI
 
-**Autora:** Yuko Murayama
-**Herramienta:** Power BI Desktop (DAX + Power Query)
-**Periodo analizado:** enero 2023 – diciembre 2024
+- **Autora:** Yuko Murayama
+- **Herramienta:** Power BI Desktop (DAX + Power Query)
+- **Periodo analizado:** enero 2023 – diciembre 2024
 
 Dashboard interactivo para analizar el desempeño comercial de una inmobiliaria con operaciones en **Ciudad de México** y **Bogotá**: ingresos, canales de venta, segmentos de clientes, evolución en el tiempo y recurrencia de compra mediante análisis de cohortes.
 
@@ -14,7 +15,7 @@ Dashboard interactivo para analizar el desempeño comercial de una inmobiliaria 
 |---|---|
 | `proyecto10_yuko_murayama.pbix` | Archivo de Power BI con el modelo, las medidas y el dashboard |
 | `proyecto10_yuko_murayama.ipynb` | Notebook del proyecto con el resumen ejecutivo |
-| `images/` | Capturas del dashboard y del modelo de datos |
+| `*.png` | Capturas del dashboard y del modelo de datos |
 | `README.md` | Documentación del proyecto |
 
 ---
@@ -74,7 +75,7 @@ ADDCOLUMNS(
 
 ## 🧩 Paso 3: Modelo de datos (esquema estrella)
 
-![Modelo de datos](images/modelo.png)
+![Modelo de datos](modelo.png)
 
 | Dimensión (1) | Tabla de hechos (*) | Cardinalidad | Filtro | Estado |
 |---|---|---|---|---|
@@ -147,22 +148,22 @@ Como análisis adicional se calculó la **retención trimestral** por cohorte (`
 ### 1️⃣ Desempeño General (Overview ejecutivo)
 KPIs (Ingreso Total, Cantidad de Ventas, Ticket Promedio, Comisión Total, Clientes Únicos, Crecimiento YoY), ingreso por ciudad, ingreso por barrio (Top 10) y tendencia mensual 2023–2024.
 
-![Desempeño General](images/desempeno_general.png)
+![Desempeño General](desempeno_general.png)
 
 ### 2️⃣ Análisis Comercial
 Número de compras por segmento, ingreso por canal de venta, tabla por tipo de propiedad con **formato condicional tipo semáforo** 🔴🟡🟢 y matriz canal × tipo. Los gráficos incluyen tooltips con las medidas de participación.
 
-![Análisis Comercial](images/analisis_comercial.png)
+![Análisis Comercial](analisis_comercial.png)
 
 ### 3️⃣ Análisis Temporal
 Comparación 2024 vs 2023: ingreso mensual, por trimestre y acumulado (YTD).
 
-![Análisis Temporal](images/analisis_temporal.png)
+![Análisis Temporal](analisis_temporal.png)
 
 ### 4️⃣ Cohorte de Clientes
 Clientes recurrentes vs. una sola compra, distribución de compras por cliente, retención trimestral, ingreso por cohorte y **matriz de cohortes** (Mes Cohorte × Mes Venta).
 
-![Cohorte de Clientes](images/cohorte_clientes.png)
+![Cohorte de Clientes](cohorte_clientes.png)
 
 ---
 
@@ -204,3 +205,4 @@ Clientes recurrentes vs. una sola compra, distribución de compras por cliente, 
 1. Descarga `proyecto10_yuko_murayama.pbix`.
 2. Ábrelo con **Power BI Desktop** (gratuito para Windows).
 3. Navega entre las páginas con los botones superiores. En el escritorio de Power BI, usa **Ctrl + clic** sobre los botones.
+
